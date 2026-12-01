@@ -132,6 +132,16 @@ figure { margin: 0; }
 
 .btn-sm { padding: 11px 18px; font-size: 0.88rem; }
 
+/* 카카오톡 버튼 */
+.btn-kakao {
+  background: #fee500;
+  color: #191919;
+  font-weight: 700;
+  box-shadow: 0 10px 24px -14px rgba(16, 26, 44, 0.55);
+}
+.btn-kakao:hover { background: #f5da00; }
+.btn-kakao svg { flex: 0 0 auto; }
+
 /* ---------- Header ---------- */
 .site-header {
   position: sticky;
@@ -780,6 +790,28 @@ figure { margin: 0; }
   color: rgba(250, 247, 241, 0.42);
 }
 
+/* ---------- 카카오톡 플로팅 버튼 (모바일) ---------- */
+.kakao-float {
+  display: none;
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 90;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: #fee500;
+  color: #191919;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  box-shadow: 0 14px 30px -12px rgba(16, 26, 44, 0.6), 0 0 0 1px rgba(16, 26, 44, 0.06);
+  transition: transform 0.25s var(--ease), background-color 0.25s var(--ease);
+}
+.kakao-float:hover { background: #f5da00; transform: translateY(-2px); }
+.kakao-float svg { flex: 0 0 auto; }
+
 /* ---------- Lightbox ---------- */
 .lightbox {
   position: fixed;
@@ -930,6 +962,9 @@ body.is-locked { overflow: hidden; }
   .map-art { aspect-ratio: 16 / 11; }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-info dl { grid-template-columns: 1fr; }
+
+  .kakao-float { display: inline-flex; }
+  .footer-bottom { padding-bottom: 84px; }
 }
 
 @media (max-width: 620px) {
@@ -976,7 +1011,7 @@ body.is-locked { overflow: hidden; }
 
 /* ---------- Print ---------- */
 @media print {
-  .site-header, .lightbox, .cta-band, .hero-bg { display: none !important; }
+  .site-header, .lightbox, .cta-band, .hero-bg, .kakao-float { display: none !important; }
   body { background: #fff; color: #000; }
   [data-reveal] { opacity: 1; transform: none; }
 }
