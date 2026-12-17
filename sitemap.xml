@@ -3,16 +3,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nohyeongrae.github.io/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://nohyeongrae.github.io/images/hero.jpg</image:loc>
-      <image:title>거성샘플 원단 샘플북</image:title>
+      <image:title>Goldentex PRESTIGE 고급 양복지 샘플북</image:title>
     </image:image>
     <image:image>
       <image:loc>https://nohyeongrae.github.io/images/gallery-suit-binder.jpg</image:loc>
-      <image:title>정장 원단 바인딩 샘플북</image:title>
+      <image:title>Goldentex PRESTIGE 정장 원단 샘플북</image:title>
     </image:image>
   </url>
 </urlset>
